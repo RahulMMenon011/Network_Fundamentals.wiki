@@ -6,7 +6,7 @@
 
 ![ip config-all](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/01b586d6-34d4-47a9-9086-d915dc9858e0)
 
-3. ipconfig /renew is used to request new ip adress
+3. ipconfig /renew is used to request new ip address
 
 ![ipconfig renew](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/fb03a16e-bd9a-483d-a6ab-d74a3067d438)
 
