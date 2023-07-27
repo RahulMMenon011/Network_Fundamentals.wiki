@@ -30,7 +30,7 @@ ping not rechable
 
 ![Screenshot 2023-07-27 140044](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/aac0fcd1-c279-48e8-9fcd-2344481e76ea)
 
-8. nslookup type-a
+8. nslookup type-a command is used to view information about DNS records
 
 ![Screenshot 2023-07-27 175542](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/92066637-15f5-4342-8cb9-5cc2c32ba13c)
 
@@ -38,7 +38,7 @@ ping not rechable
 
 ![Screenshot 2023-07-27 133436](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/fa8c8a7b-7bb7-4046-890b-177a9b5b0be0)
 
-10. arp -a command
+10. arp -a command is used to show the arp cache
 
 ![Screenshot 2023-07-27 140448](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/b55c57d9-df78-434e-ac4a-bace82890617)
 
