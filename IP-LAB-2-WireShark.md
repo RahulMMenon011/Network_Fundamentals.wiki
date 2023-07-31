@@ -76,6 +76,8 @@ a. the information about the general incoming network traffic with domain names
 ![VirtualBox_Kali Linux_31_07_2023_21_23_391](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c8feaeb5-8e0f-45c0-904f-af8cf47fd4d5)
 
 b. get traffic information on a specified address
+![VirtualBox_Kali Linux_31_07_2023_21_35_223](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/64c69063-d70e-4455-9875-5cf8eac9c852)
+
 
 
 
