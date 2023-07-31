@@ -25,6 +25,28 @@ b. tracert -d over google.com
 
 1. 17 hops
 
+2. The output is not same as first time, it has decreased no of hops.
+
+![Screenshot 2023-07-31 195014](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/057a94b1-ba67-41cc-982c-586b7b6538ee)
+
+3. Netstat
+
+a. used netstat -r to display routing table
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/413a33ca-7760-451b-95e5-351b9278bda7)
+
+b. used netstat -e -s to display ehternet statistics
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/b9e609c6-2379-402d-bf30-bab395ab73a7)
+![Screenshot 2023-07-31 200603](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f3240abb-5bf1-4a99-b967-29c3d092cbda)
+![Screenshot 2023-07-31 200613](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/1e5b18c6-31e0-4952-bde1-5378bbf609e1)
+
+4. nslookup is used for users to enter a host name and find out the corresponding IP address or domain name system (DNS) record
+
+a. ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5451c636-ce82-404d-993d-bf03c959de6c)
+
+
+
 
 
 
