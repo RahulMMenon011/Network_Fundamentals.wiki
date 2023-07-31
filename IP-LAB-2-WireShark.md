@@ -66,6 +66,18 @@ c.arp -d is used to delete an arp entry
 ![Screenshot 2023-07-31 204820](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e93bd7ae-0414-44c9-8c2b-6043fc44f614)
 ![Screenshot 2023-07-31 204857](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/127214b9-5f3e-424a-9002-06cb3a7c9f56)
 
+d arp -s is used to add an entry to the cache
+
+![Screenshot 2023-07-31 204820](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/b03319b5-ca76-4618-b448-dce513872f42)
+
+6.tcpdump
+
+a. the information about the general incoming network traffic with domain names
+![VirtualBox_Kali Linux_31_07_2023_21_23_391](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c8feaeb5-8e0f-45c0-904f-af8cf47fd4d5)
+
+b. get traffic information on a specified address
+
+
 
 
 
