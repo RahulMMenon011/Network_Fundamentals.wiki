@@ -43,7 +43,28 @@ b. used netstat -e -s to display ehternet statistics
 
 4. nslookup is used for users to enter a host name and find out the corresponding IP address or domain name system (DNS) record
 
-a. ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5451c636-ce82-404d-993d-bf03c959de6c)
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5451c636-ce82-404d-993d-bf03c959de6c)
+a. Internet adress is 192.168.93.131
+
+![Screenshot 2023-07-31 201639](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/7a7754c7-5a7b-4bd9-9349-39676d381390)
+b. mail exchanger is smtp google.com
+
+![Screenshot 2023-07-31 202233](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/af848a01-affb-4bff-ac6c-75b9ec99f4ef)
+c name server is amazonaws
+
+5. 
+a. using command arp -a
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2528c14f-04d9-4903-a7bf-99edebf7b26b)
+
+b. arp address for a particular interface
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/28c2c90f-f172-41e8-9f9f-eedd50e380c9)
+
+c.arp -d is used to delete an arp entry
+![Screenshot 2023-07-31 204820](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e93bd7ae-0414-44c9-8c2b-6043fc44f614)
+![Screenshot 2023-07-31 204857](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/127214b9-5f3e-424a-9002-06cb3a7c9f56)
+
+
+
 
 
 
