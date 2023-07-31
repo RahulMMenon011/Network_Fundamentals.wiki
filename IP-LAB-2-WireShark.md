@@ -110,6 +110,34 @@ a. password is LIMBO
 
 ![Screenshot 2023-07-31 223650](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f8f75e21-0328-4f05-88f8-5e330c27c71d)
 
+b Call ID
+
+![Screenshot 2023-07-31 224845](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4071681b-8204-49f9-96a8-170ecfa9f40a)
+
+4)Bluetooth Devices
+
+![Screenshot 2023-07-31 225413](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/bfdd2641-b3bd-4413-82bd-0e0d64a2d95b)
+
+Bluetooth Adapter is ChiconyE
+
+a)WPA handshake details
+
+![Screenshot 2023-07-31 231037](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/07936e9c-7f45-4055-8d86-01b4d22e7586)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
