@@ -73,10 +73,50 @@ d arp -s is used to add an entry to the cache
 6.tcpdump
 
 a. the information about the general incoming network traffic with domain names
+
 ![VirtualBox_Kali Linux_31_07_2023_21_23_391](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c8feaeb5-8e0f-45c0-904f-af8cf47fd4d5)
 
 b. get traffic information on a specified address
+
 ![VirtualBox_Kali Linux_31_07_2023_21_35_223](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/64c69063-d70e-4455-9875-5cf8eac9c852)
+
+7 wireshark
+1)
+a. data transfered
+
+![Screenshot (35)](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5fc58148-3c7f-4320-8f2b-b40617e9b78e)
+
+b source and destination ip address
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/a749bcb0-ffd8-43b9-929f-b8a659fb3de6)
+
+c. checksum status
+
+![Screenshot 2023-07-31 215253](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/65def140-bd73-481e-84be-bb2d921c8704)
+
+2)
+a. name and type of file is 1.jpg
+
+b.exporting that file
+
+![Screenshot 2023-07-31 220808](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/af625fcc-5007-48de-80cd-925bedc0f51f)
+ 
+c. hostname
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/adf43dc6-f9e9-4e78-ab4d-578e64fcf6ad)
+
+3)
+a. password is LIMBO
+
+![Screenshot 2023-07-31 223650](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f8f75e21-0328-4f05-88f8-5e330c27c71d)
+
+
+
+
+
+
+
+
 
 
 
