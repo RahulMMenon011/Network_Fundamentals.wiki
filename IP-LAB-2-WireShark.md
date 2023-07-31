@@ -35,7 +35,7 @@ a. used netstat -r to display routing table
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/413a33ca-7760-451b-95e5-351b9278bda7)
 
-b. used netstat -e -s to display ehternet statistics
+b. used netstat -e -s to display ethernet statistics
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/b9e609c6-2379-402d-bf30-bab395ab73a7)
 ![Screenshot 2023-07-31 200603](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f3240abb-5bf1-4a99-b967-29c3d092cbda)
@@ -44,15 +44,21 @@ b. used netstat -e -s to display ehternet statistics
 4. nslookup is used for users to enter a host name and find out the corresponding IP address or domain name system (DNS) record
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5451c636-ce82-404d-993d-bf03c959de6c)
+
 a. Internet adress is 192.168.93.131
 
 ![Screenshot 2023-07-31 201639](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/7a7754c7-5a7b-4bd9-9349-39676d381390)
+
 b. mail exchanger is smtp google.com
 
 ![Screenshot 2023-07-31 202233](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/af848a01-affb-4bff-ac6c-75b9ec99f4ef)
+
 c name server is amazonaws
 
-5. 
+5. arp and rarp
+arp is a networking protocol that is used to map a network address, such as an IP address, to a physical (MAC) address.
+rarp is a protocol a physical machine in a local area network can use to request its IP address
+
 a. using command arp -a
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2528c14f-04d9-4903-a7bf-99edebf7b26b)
@@ -123,6 +129,19 @@ Bluetooth Adapter is ChiconyE
 a)WPA handshake details
 
 ![Screenshot 2023-07-31 231037](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/07936e9c-7f45-4055-8d86-01b4d22e7586)
+
+b)Geo Location
+
+![Screenshot 2023-07-31 232851](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/10c3451b-d187-42e6-909f-e25d84b42128)
+
+c) Wireless information
+
+![Screenshot 2023-07-31 233749](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5bcff77b-2f8c-4da1-93fd-78502a296f57)
+
+
+
+
+
 
 
 
