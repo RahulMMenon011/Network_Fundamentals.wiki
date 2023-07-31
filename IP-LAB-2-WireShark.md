@@ -54,14 +54,18 @@ c name server is amazonaws
 
 5. 
 a. using command arp -a
+
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2528c14f-04d9-4903-a7bf-99edebf7b26b)
 
 b. arp address for a particular interface
+
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/28c2c90f-f172-41e8-9f9f-eedd50e380c9)
 
 c.arp -d is used to delete an arp entry
+
 ![Screenshot 2023-07-31 204820](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e93bd7ae-0414-44c9-8c2b-6043fc44f614)
 ![Screenshot 2023-07-31 204857](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/127214b9-5f3e-424a-9002-06cb3a7c9f56)
+
 
 
 
