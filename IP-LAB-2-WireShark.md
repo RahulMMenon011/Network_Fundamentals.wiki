@@ -136,7 +136,10 @@ b)Geo Location
 
 c) Wireless information
 
-![Screenshot 2023-07-31 233749](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/5bcff77b-2f8c-4da1-93fd-78502a296f57)
+![Screenshot 2023-08-01 114015](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2bdcf640-4b2e-4645-9c1e-0665d751e094)
+
+
+
 
 
 
