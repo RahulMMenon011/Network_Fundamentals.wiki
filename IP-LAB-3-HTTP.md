@@ -18,15 +18,15 @@ Languages en-US
 
 4. What is the status code returned from the server to your browser?
 
-![Screenshot 2023-08-04 223420](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/a89d52d6-aacd-4cb0-9ef5-081341a79d89)
+![Screenshot 2023-08-04 225230](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/d054cf2b-0804-438b-b823-a1b7d0dbcdd3)
 
 5. When was the HTML file that you are retrieving last modified at the server?
 
-![Screenshot 2023-08-04 223458](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/29b35af2-dc96-475f-a391-a1253b52b5ff)
+![Screenshot 2023-08-04 225325](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/07abfd40-2cea-43d8-b7bf-776167c9ec9e)
 
 6. How many bytes of content are being returned to your browser?
 
-![WhatsApp Image 2023-08-04 at 10 39 30 PM](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c554a84c-7c3a-46d7-ac34-2070030df950)
+![Screenshot 2023-08-04 225425](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/af9849fa-f0c8-4eb1-a548-eaad7178dede)
 
 7.By inspecting the raw data in the packet content window, do you see any headers within the data 
 that are not displayed in the packet-listing window? If so, name one.
