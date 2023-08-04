@@ -26,7 +26,7 @@ Languages en-US
 
 6. How many bytes of content are being returned to your browser?
 
-![Screenshot 2023-08-04 223552](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/92f2709a-82e4-4683-a929-9b90362b47d4)
+![WhatsApp Image 2023-08-04 at 10 39 30 PM](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c554a84c-7c3a-46d7-ac34-2070030df950)
 
 7.By inspecting the raw data in the packet content window, do you see any headers within the data 
 that are not displayed in the packet-listing window? If so, name one.
