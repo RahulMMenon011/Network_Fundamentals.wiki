@@ -59,6 +59,51 @@ Status code is 304 not modified,server did not return the content explicitly.
 
 ![Screenshot 2023-08-05 213224](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/14e4fa2f-caa3-4cf0-a174-285e421112fc)
 
+12.How many HTTP GET request messages did your browser send? Which packet number in the 
+trace contains the GET message for the Bill or Rights? 
+
+My browser sent only 1 HTTP GET request, the packet number was 300.
+
+![Screenshot 2023-08-05 221406](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/06e51497-f9f6-482a-9bf9-75b347efd2bd)
+
+13.Which packet number in the trace contains the status code and phrase associated with the 
+response to the HTTP GET request? 
+
+Packet 315 contains the status code and the phrase.
+
+14.What is the status code and phrase in the response?
+
+Status code is 200 and response phrase is OK.
+
+15.How many data-containing TCP segments were needed to carry the single HTTP response and 
+the text of the Bill of Rights?
+
+2 TCP Segments
+
+![Screenshot 2023-08-05 222456](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/30b4d68d-c67c-422b-bb34-5ced2297ae27)
+
+16.What is the server’s response (status code and phrase) in response to the initial HTTP GET 
+message from your browser?
+
+Status code is 401,resoonse is unauthorized acess.
+
+![Screenshot 2023-08-05 225203](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4375d383-e329-4bb7-9645-972f5c231436)
+
+17.When your browser sends the HTTP GET message for the second time, what new field is included 
+in the HTTP GET message?
+
+![Screenshot 2023-08-05 225059](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/0b77e0db-5874-4271-9025-b02f0cd13ecf)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
