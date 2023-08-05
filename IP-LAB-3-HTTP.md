@@ -33,6 +33,43 @@ that are not displayed in the packet-listing window? If so, name one.
 
 No
 
+8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an 
+“IF-MODIFIED-SINCE” line in the HTTP GET?
+
+No there is no IF-MODIFIED-SINCE in the HTTP GET
+
+9.Inspect the contents of the server response. Did the server explicitly return the contents of the 
+file? How can you tell? 
+
+The server did explicitly return the contents.
+
+![Screenshot 2023-08-05 212054](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f79e818d-465d-47c7-b44b-56e8dba1d0f3)
+
+10.Now inspect the contents of the second HTTP GET request from your browser to the server. Do 
+you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+
+Yes, in the second GET request there is an IF-MODIFIED-SINCE line
+
+![Screenshot 2023-08-05 212913](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/61e02d62-3d1c-4256-84e4-0af1b73dd3c2)
+
+11.What is the HTTP status code and phrase returned from the server in response to this second 
+HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+Status code is 304 not modified,server did not return the content explicitly.
+
+![Screenshot 2023-08-05 213224](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/14e4fa2f-caa3-4cf0-a174-285e421112fc)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
