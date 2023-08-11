@@ -21,6 +21,19 @@ d)What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to
 
 e)What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field?
 
+Sequence number of the TCP segment is 1
+
+![Screenshot 2023-08-11 162406](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c0cd44d4-6a9a-47ab-a46b-6034c5b86504)
+
+f)Plot the RTT graph using Wireshark.
+
+![Screenshot 2023-08-11 162959](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/27d4f52a-5d39-4a7a-b536-24d3145e7f05)
+
+g)What is the length of each of the first six TCP segments (HTTP POST)?
+
+
+
+
 
 
 
