@@ -1,4 +1,6 @@
-1) a. What is the IP address and TCP port number used by the client computer (source) that is transferring the file to gaia.cs.umass.edu?
+TCP
+
+1) a)What is the IP address and TCP port number used by the client computer (source) that is transferring the file to gaia.cs.umass.edu?
    IP address: 192.168.1.102
    Source port: 1161
 
@@ -30,6 +32,71 @@ f)Plot the RTT graph using Wireshark.
 ![Screenshot 2023-08-11 162959](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/27d4f52a-5d39-4a7a-b536-24d3145e7f05)
 
 g)What is the length of each of the first six TCP segments (HTTP POST)?
+ First six packet along with post
+
+![Screenshot 2023-08-11 200657](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4fbc0c99-0177-4495-a492-8d41d3fc9cd1)
+
+h)Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
+
+ No retransmission occurs since the iRTT field remains the same for all.
+ 
+![Screenshot 2023-08-11 202907](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/3c95bc4a-2b17-44a2-8569-09f75af70852)
+
+i)What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
+
+![Screenshot 2023-08-11 205446](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/d7f2948e-0e8a-4eea-8385-69bac8c8e10b)
+
+The throughput is bytes transfered/time.
+
+UDP
+
+j)Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields
+
+![Screenshot 2023-08-11 210906](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/7a7eb7b3-453e-4025-996b-547fe39895bc)
+
+k)By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/996cee33-be4e-47c8-ba2b-f8bcf5a595f5)
+
+l)The value in the Length field is the length of what? Verify your claim with your captured UDP packet
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e4ab539f-d111-40b3-9c81-95cac286eae8)
+
+m)What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation
+
+protocol number is 11 in hexadecimal and 17 in decimal.
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/d6a8e749-c206-4872-9016-b780c4ecee18)
+
+n)Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.
+
+![Screenshot 2023-08-11 214723](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e486826d-2395-4f5c-a1cb-8ceb42ee6adc)
+![Screenshot 2023-08-11 215017](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2be53ce4-9b27-4221-baec-732feed377c0)
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
