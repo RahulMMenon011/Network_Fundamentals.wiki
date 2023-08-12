@@ -29,12 +29,14 @@ Sequence number of the TCP segment is 1
 
 f)Plot the RTT graph using Wireshark.
 
-![Screenshot 2023-08-11 162959](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/27d4f52a-5d39-4a7a-b536-24d3145e7f05)
+![Screenshot 2023-08-12 215444](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/88a779ed-a13e-4718-8378-db4110e9f0b7)
 
 g)What is the length of each of the first six TCP segments (HTTP POST)?
  First six packet along with post
 
 ![Screenshot 2023-08-11 200657](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4fbc0c99-0177-4495-a492-8d41d3fc9cd1)
+
+![Screenshot 2023-08-12 215536](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/94f999e8-3a1c-48ad-9c95-3b80da8be0a0)
 
 h)Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
 
@@ -44,7 +46,7 @@ h)Are there any retransmitted segments in the trace file? What did you check for
 
 i)What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
 
-![Screenshot 2023-08-11 205446](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/d7f2948e-0e8a-4eea-8385-69bac8c8e10b)
+![Screenshot 2023-08-12 215509](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/79f756ca-9687-47b6-b474-e7df277e1655)
 
 The throughput is bytes transfered/time.
 
