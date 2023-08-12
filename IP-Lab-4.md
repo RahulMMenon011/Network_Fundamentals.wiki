@@ -41,7 +41,9 @@ g)What is the length of each of the first six TCP segments (HTTP POST)?
 h)Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
 
  No retransmission occurs since the iRTT field remains the same for all.
- 
+
+![260040950-1ffa5669-6909-4e08-942a-e91117ddc9ac](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/6b50abbf-6fdd-462f-8fe7-11d1ecbe424e)
+
 ![Screenshot 2023-08-11 202907](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/3c95bc4a-2b17-44a2-8569-09f75af70852)
 
 i)What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
