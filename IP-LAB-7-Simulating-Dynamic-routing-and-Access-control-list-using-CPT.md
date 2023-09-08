@@ -44,5 +44,16 @@ accessing ACL via (192.168.10.3) in AB1 network (192.168.10.1).
 
 4.Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule.
 
+accessing ACL via (192.168.20.3) in AB1 network (192.168.20.1) and blocked AB1 network from AB3.
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/eb34c547-0b35-467c-b834-7c2f8f194074)
+
+From C2 in network (AB3) to A1 and A2 in nerwork (AB1)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/46e13355-054a-48d2-9899-854fe351e26f)
+
+
+
+
 
 
