@@ -28,6 +28,32 @@ Host V
 
 Client is not able to communicate with Host V
 
+Task 2 Create a TUN interface
+
+3.1 Task 2.a Name of interface
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/1a49c3e1-bd4f-4c82-987e-954e8ff7f425)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/902530b6-94c6-4045-b694-84f5f91b112c)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4d6d010f-9d6d-4079-b05c-d7efc52fbe3d)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/1163a6c7-ab90-42a9-98ec-37dd26c19683)
+
+Task 2.b: Set up the TUN Interface
+
+After running the two commands,run the "ip address" command again we can notice that ip address are assigned
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/e80bc80f-fc9c-4555-94c4-12e01e6797b5)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/7f384775-9bfb-49a8-a768-32beec121ab0)
+
+Task 2.c: Read from the TUN Interface
+
+
+
+
+
 
 
 
