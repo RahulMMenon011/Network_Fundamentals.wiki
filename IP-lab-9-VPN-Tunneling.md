@@ -50,6 +50,14 @@ After running the two commands,run the "ip address" command again we can notice 
 
 Task 2.c: Read from the TUN Interface
 
+![278410725-468c49b3-12ed-4029-8f70-71a7b47f9ab2](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/f8732879-54d2-4054-a62b-f47caca1500d)
+
+Task 2.d: Write to the TUN Interface
+
+![278406519-74cf295f-8148-463f-a060-52b70c22ab7c](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/3241a965-54dc-4735-8240-0e26481a775b)
+
+
+
 
 
 
