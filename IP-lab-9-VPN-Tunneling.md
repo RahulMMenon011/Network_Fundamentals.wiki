@@ -184,6 +184,163 @@ in a Terminal, ping 192.168.60.101 command is run
 
 The packet capture is observed as shown in below screenshot.
 
+![WhatsApp Image 2023-10-27 at 22 50 38_0edda4bb](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/9c4262c2-48f5-4fe0-bf19-4b8491bce9e6)
+
+Task 5: Handling Traffic in Both Directions
+
+* On the Host V, the default gateway needs to be set using the below command.
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/3a587341-650f-4a2d-b954-433edb38e700)
+
+```
+server.py
+
+#!/usr/bin/python3
+import fcntl
+import struct
+import os
+import socket
+import subprocess
+import select
+from scapy.all import *
+
+# Enable IP forwarding
+subprocess.run(["sudo", "sysctl", "net.ipv4.ip_forward=1"])
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_NO_PI = 0x1000
+TUN_IP = "192.168.53.98"  # IP address of the TUN interface on the server
+SERVER_IP = "10.0.2.4"  # VPN Server's IP on NAT Network
+PORT = 9090
+
+# Create the TUN interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'Ananthan%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Set up the TUN interface with an IP address
+os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
+
+# Enable the TUN interface
+os.system("ip link set dev {} up".format(ifname))
+
+# Create a UDP socket to receive data from the VPN Client
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind((SERVER_IP, PORT))
+
+ip = "10.0.2.15"  # NAT Network IP for VPN Client
+
+while True:
+    # This will block until at least one interface is ready
+    ready, _, _ = select.select([sock, tun], [], [])
+    for fd in ready:
+        if fd is sock:
+            data, (ip, port) = sock.recvfrom(2048)
+            pkt = IP(data)
+            print("From socket <==: {} --> {}".format(pkt.src, pkt.dst))
+            os.write(tun, data)
+        if fd is tun:
+            packet = os.read(tun, 2048)
+            pkt = IP(packet)
+            print("From tun ==>: {} --> {}".format(pkt.src, pkt.dst))
+            sock.sendto(packet, (ip, port))
+
+```
+```
+client code
+
+
+#!/usr/bin/python3
+import fcntl
+import struct
+import os
+import time
+import socket
+import select
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_TAP = 0x0002
+IFF_NO_PI = 0x1000
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'suz%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Configure the network interface
+os.system("ip addr add 192.168.53.99/24 dev {}".format(ifname))
+os.system("ip link set dev {} up".format(ifname))
+
+# Add a route for the 192.168.60.0/24 network through the tun interface
+os.system("ip route add 192.168.60.0/24 dev {}".format(ifname))
+
+# Function to check if a packet is an ICMP echo request
+def check_icmp_req(bytes_in):
+    pkt_in = IP(bytes_in)
+    if ICMP in pkt_in and pkt_in[ICMP].type == 8:
+        return True
+    return False
+
+# Define the server's IP address and port
+SERVER_IP = "10.0.2.4"  # Replace with the actual server IP address
+SERVER_PORT = 9090  # Replace with the actual server port number
+
+# Create a UDP socket
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+while True:
+    try:
+        # This will block until at least one interface is ready
+        ready, _, _ = select.select([sock, tun], [], [])
+        for fd in ready:
+            if fd is sock:
+                data, (ip, port) = sock.recvfrom(2048)
+                pkt = IP(data)
+                print("From socket <==: {} --> {}".format(pkt.src, pkt.dst))
+                os.write(tun, bytes(pkt))
+            if fd is tun:
+                packet = os.read(tun, 2048)
+                pkt = IP(packet)
+                print("From tun ==>: {} --> {}".format(pkt.src, pkt.dst))
+                sock.sendto(packet, (SERVER_IP, SERVER_PORT))
+    
+    except Exception as e:
+        print(f"Error processing packet: {e}")
+
+    time.sleep(1)  # Adjust the sleep time as needed
+```
+Testing: Once this is done, we should be able to communicate with Machine V from Machine U, and the VPN tunnel (un-encrypted) is now complete. Please show your wireshark proof using about ping and telnet commands. In your proof, you need to point out how your packets flow
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c4a2aba9-cfdc-4ec4-915a-97af3a46cb84)
+
+To proof that the VPN tunnel works and trace the sequence of events, a single ping can be done from Host U to Host V with ping 192.168.60.101 as seen below
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/7a1aa65e-4871-4727-8d5b-f82f20c1eefe)
+
+Wireshark Packet capture is started on Host V
+
+ping 192.168.60.101 command is run on Host U
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/532f1e96-f8c4-4be5-833f-451b632424a8)
+
+A similar process can be observed with telnet as well. Host U can telnet to Host V using telnet 192.168.60.101 as shown below.
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/ad3e80c7-75e0-43a9-a320-4fbbdeca3634)
+
+As ping and telnet from Host U to Host V can be performed successfully, it can be seen that the VPN tunnel is complete and enables Host U to communicate with Host V and vice versa.
+
+
 
 
 
