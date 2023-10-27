@@ -79,6 +79,39 @@ Wirehark Output
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4c920a6a-b13b-4d04-877d-9b72a13d7771)
 
+Task 4
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/dc4daef0-604c-43c9-84c6-b506305b498c)
+
+To implement the above concept using socket programming and creating a chat room for client1 and client2 where server is the key distributer
+
+server.py
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/347e623f-8bda-48f9-a123-97ea8917b90b)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/6fe73b38-61fe-447c-a9de-0555ee467605)
+
+Client.py
+
+same code for both clinet
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/a3d7788b-d4ef-495c-89df-68157d3da58d)
+
+Output
+
+Server
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/35efb00d-4de9-46ad-8214-f1ae0bb153e1)
+
+Client
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/50690e31-44b0-401f-ab59-8ceab4aea139)
+
+
+Wireshark Output
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/be8bfbc9-efcf-476b-a501-c29fe3dddf52)
+
 
 
 
