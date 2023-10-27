@@ -47,11 +47,39 @@ Client
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/839b5e76-a81c-4764-8dae-ff24cd5f19e6)
 
-
-
 Wireshark Output
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/1bbc52fd-57f6-4df0-a8ad-b1c923761c88)
+
+Task 3 
+
+simple socket program to implement to way communication between the client and sever with encryption (2 way)
+
+2wayserverwithrsa.py
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/6f9879ff-5d3b-412e-b55a-57f06f9cb6eb)
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/39a97b40-69c5-4139-bd2f-84211e08a98b)
+
+2wayclientwithrsa.py
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/75612365-3c94-44cc-97c5-2477762e2650)
+
+Output
+
+Server
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/b2a438b2-c525-4ba5-b33c-053b12dcf3f4)
+
+Client
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/98fe398a-aeaf-4532-945e-354945dc8204)
+
+Wirehark Output
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/4c920a6a-b13b-4d04-877d-9b72a13d7771)
+
+
 
 
 
