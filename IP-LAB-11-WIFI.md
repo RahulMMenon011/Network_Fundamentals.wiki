@@ -88,6 +88,44 @@ Client making HTTPS request using Web Browser
 
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
+Beacon Frame
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/048fc1db-bcc7-4a82-a39a-3e0719b42ff0)
+
+Probe Response
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/eb5b7795-6a29-4066-a6b3-290d3316a657)
+
+Acknowledgement
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/1c44de88-c8bb-4101-ab9f-05f1903aa70b)
+
+Authentication
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/bd304875-b65c-41e9-8eac-163e94de547f)
+
+Request Identity
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/aa6a7001-b57a-468b-998e-bf3246fc0bec)
+
+Response Identity
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/cba2e4db-5050-45c2-8c84-9e08c8215472)
+
+4 Way handshake
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/99ad6f1d-8332-4772-b45d-4831f40e1a03)
+
+Start
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c4eb7917-7f0b-4c2e-b295-23a1fec19ce6)
+
+f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+
+
 
 
 
