@@ -132,7 +132,7 @@ WPA2-Enterprise
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/eac877eb-04a0-427f-9286-30874d37e707)
 
-### Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
 [WigleWifi.csv](https://github.com/RahulMMenon011/Network_Fundamentals/files/13380284/3.WigleWifi_20231116102324.csv)
 
