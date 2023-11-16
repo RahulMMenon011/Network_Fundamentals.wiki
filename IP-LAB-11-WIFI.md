@@ -1,4 +1,4 @@
-1. Open Wi-Fi (No Password) - Personal
+### 1. Open Wi-Fi (No Password) - Personal
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/00a4c47f-9c20-4985-ae2f-f1d8dedbefbd)
 
@@ -24,7 +24,7 @@ Security risk
 
 Secuity reason was we where able to moniter all the users that connect to open source network.
 
-2. Wi-Fi with WPA2 – Personal (As an insider)
+### 2. Wi-Fi with WPA2 – Personal (As an insider)
 
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
@@ -56,7 +56,7 @@ ii. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/c8f83594-00e8-43af-805a-6600bf0670e7)
 
-3. Wi-Fi with WPA2 – Personal (As an outsider)
+### 3. Wi-Fi with WPA2 – Personal (As an outsider)
 
 b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
 
@@ -84,7 +84,7 @@ Client making HTTPS request using Web Browser
 
 ![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/225ce711-4b8e-4d98-86a4-c5759d890c3a)
 
-4. Wi-Fi with WPA2 – Enterprise
+### 4. Wi-Fi with WPA2 – Enterprise
 
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
@@ -123,6 +123,31 @@ Start
 f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
 
 The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+WPA2-Personal
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/2342e770-3399-4055-b553-67dac9085750)
+
+WPA2-Enterprise
+
+![image](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/eac877eb-04a0-427f-9286-30874d37e707)
+
+### Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+
+[WigleWifi.csv](https://github.com/RahulMMenon011/Network_Fundamentals/files/13380284/3.WigleWifi_20231116102324.csv)
+
+We are able to see the latitude and longitude location of the Access Point.
+
+We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+
+We are able to see the AuthMode and MAC address of the Access Point.
+
+The KML file was imported to Google Earth and the location of the different access points were seen in the map.
+
+![image-22](https://github.com/RahulMMenon011/Network_Fundamentals/assets/140642506/fb634662-1495-4ea2-9143-b766fa991e07)
+
+
+
 
 
 
